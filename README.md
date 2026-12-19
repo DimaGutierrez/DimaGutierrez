@@ -1,4 +1,4 @@
-#UIX, Marketing Digital & Web Designer | E-commerce
+# UIX, Marketing Digital & Web Designer | E-commerce
 [![Portfolio de Diego Ramiro Gutiérrez](https://raw.githubusercontent.com/DimaGutierrez/DimaGutierrez/refs/heads/main/Captura%20de%20pantalla%202026-08-29%20160025.png)](https://diegogutierrez.pages.dev/)
 
 <p align="center">
